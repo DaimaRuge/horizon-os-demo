@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Horizon OS — Smart RV Space System Demo
 
-## Getting Started
+A web-based interactive demo for **Horizon OS**, a voice-first, Agent-driven smart RV space operating system designed for the North American towable RV market.
 
-First, run the development server:
+## Quick Start
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Features
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **8 Navigation Modules**: Home, Spaces, Scenes, Travel, Music, Video, Vitals, System
+- **6 Visual Themes**: Western Road, Lakeside Glow, Mountain Mist, Ocean Breeze, Morning Forest, Sunset Glow
+- **RV Butler**: Animated AI agent with multiple states (idle, listening, thinking, executing)
+- **Glass-morphism UI**: Frosted glass cards over themed gradient backgrounds
+- **Full RV Control Dashboard**: Energy, water, climate, devices, scenes
+- **Scene Engine**: One-touch scene execution with animated action reveal
+- **System Console**: Professional-grade sub-system monitoring
 
-## Learn More
+## Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- **Next.js 16** + React 19 + TypeScript
+- **Tailwind CSS 4** with CSS variables for theming
+- **Geist Sans/Mono** fonts
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Theme Switching
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Click the palette button in the top bar. Themes cycle through:
+1. Western Road (amber/desert)
+2. Lakeside Glow (blue/lake)
+3. Mountain Mist (green/forest)
+4. Ocean Breeze (teal/ocean)
+5. Morning Forest (lime/forest)
+6. Sunset Glow (pink/sunset)
 
-## Deploy on Vercel
+## Project Structure
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```
+src/
+├── app/              # Next.js App Router
+├── components/       # UI components (Butler, Dashboard, Navigation, etc.)
+├── hooks/            # Theme context provider
+└── lib/              # Theme definitions
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Documentation
+
+- [Horizon OS PRD v2.0](../HorizonOS-PRD-v2.md) — Full product requirements document
+
+## License
+
+Internal use only — Horizon OS Product Team
